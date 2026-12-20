@@ -1,1 +1,2 @@
-"# IECE_pRoject" 
+First semester univeristy Introduction to Electrical and Computer Engineering Project In which we tackled a daily life problem: Water tank overflows and dry running of motor when water is not present which wastes thousands of litres of water everyday and electricity. 
+Using microcontroller rasberyy pi pico 2W, we automated the water tank system which automatically turns on the water supply through the motor when water is below the threshold you selected, and turns off at optimal 80-90% height of tank. The dry running condition of motor is also solved since the motor runs only after detecting the water in the pipe and prevents motor burning and electricity wastage.
